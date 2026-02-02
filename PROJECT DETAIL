@@ -1,0 +1,5 @@
+The Menu Driven Billing Calculator using Python is a simple application developed to perform basic billing operations in an interactive manner. The program allows the user to calculate the total bill amount based on the price and quantity of items purchased. It is designed using fundamental Python concepts such as input and output functions, arithmetic operators, conditional statements, and looping structures.
+
+The user is provided with a menu that contains different options like adding item cost, subtracting discount, multiplying quantity, dividing amount, viewing total bill, and exiting the program. Based on the user’s choice, the corresponding operation is performed and the total bill amount is updated instantly.
+
+This project helps to understand how real-time billing systems work in shops and supermarkets. It demonstrates how Python can be used to automate simple calculations and reduce manual errors. The program is user-friendly and can be easily modified to include more features such as GST calculation, multiple items, and discount offers.
